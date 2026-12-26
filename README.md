@@ -14,6 +14,15 @@ The final notebook from the IBM *Tools for Data Science* course: a short overvie
 - Development tools such as Jupyter Notebooks and RStudio
 - Simple arithmetic in Python, including converting minutes to hours
 
+![The two code cells with their results](docs/images/code-output.jpg)
+
+<details>
+<summary>See the whole notebook</summary>
+
+![Every cell of the notebook](docs/images/notebook.jpg)
+
+</details>
+
 ## Open it
 
 GitHub shows the notebook in the browser. To run it yourself:
@@ -24,6 +33,14 @@ cd IBM_Tools_for_DataScience
 pip install notebook
 jupyter notebook DataScienceEcosystem.ipynb
 ```
+
+## Known limitations
+
+- This is a course exercise. It summarises tools and doesn't analyse a dataset.
+
+## Credits
+
+Written for the *Tools for Data Science* course by IBM.
 
 ## Author
 
